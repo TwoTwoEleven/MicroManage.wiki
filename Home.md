@@ -1,10 +1,8 @@
 # Micro Manage all. the. things.
 
-Micro Manage allows you to adjust the position, rotation and size of objects in your factory.
+Micro Manage is a mod for the factory building game, [Satisfactory](https://satisfactory.gamepedia.com/Satisfactory_Wiki).
 
-<video controls="" width="720" height="405">
-  <source src="https://i.imgur.com/mVCg3Pi.mp4" autoplay="" controls="" type="video/mp4">
-</video>
+Micro Manage allows you to adjust the position, rotation and size of objects in your factory with a wide suite of tools.
 
 ***
 
@@ -12,8 +10,8 @@ Micro Manage allows you to adjust the position, rotation and size of objects in 
 
 * Multiplayer compatible
 * Move, rotate or resize items in your factory
-* Movement and rotation is relative to the player view for easy usage
-* Perform operations on large groups of objects at the same time (select with Ctrl-LeftClick, deselect with Ctrl-RightClick)
+* Movement and rotation can be relative to the player view for easy usage
+* Perform operations on large groups of objects at the same time
 * Undo recent Micro Manage changes using Ctrl-Z
 * Repeat-while-pressed functionality for adjustments, selection and undo (configurable)
 * Power lines, recipes, inventories, paint color, deconstruct refund, pipette tool all preserved
@@ -22,11 +20,15 @@ Micro Manage allows you to adjust the position, rotation and size of objects in 
 
 ***
 
-### Micro manage your friends
+## Documentation
 
-<video controls="" width="720" height="303">
-  <source src="https://i.imgur.com/4fxChdi.mp4" type="video/mp4">
-</video>
+- Quick Start with Micro Manage
+- Detailed Tool Documentation
+- Tips and Tricks
+- Examples
+- Known Issues
+- Future Stuff
+- Contacting the Author
 
 ***
 
@@ -41,25 +43,9 @@ Micro Manage allows you to adjust the position, rotation and size of objects in 
 
 ***
 
-### Rotate your pumps
-
-<video controls="" width="720" height="405">
-  <source src="https://i.imgur.com/zaDBtvO.mp4" type="video/mp4">
-</video>
-
-***
-
 ## Movement/Rotation Is Relative To Direction Player Is Facing
 
 Objects have a natural orientation (x, y, and z axis) that they will move and rotate with.  Commands on the horizontal plane (x and y axis) will be based on what direction you are facing.  For example move back/forth will always move an object away/towards the direction you are facing within the constraints of the object's natural orientation.
-
-***
-
-### Get creative!
-
-<video controls="" width="720" height="405">
-  <source src="https://i.imgur.com/JBE60xv.mp4" type="video/mp4">
-</video>
 
 ***
 
@@ -89,34 +75,9 @@ Foundations that are flat rotated (spin) should allow normal snapping in all dir
 * Landscape (map content) editing tools
 * Machine monitoring and management tools
 
-## Videos
-
-***
-
-#### Watch TotalXclipse's Mod Monday Micro Manage Spotlight for a whole lot of Satisfactory Mmmm.  
-
-[Youtube: Mod Monday Micro Manage Spotlight by TotalXclipse<p><img src="https://i.imgur.com/f8HWYXT.png">](https://youtu.be/JKN1kStjh0A)
-
-***
-
-#### Dan P on Youtube shows off the start of their massive offshore oil rig and how they used Micro Manage to create some unique structures
-
-[Youtube: Offshore Oil Rig (Part 1) by Dan P<p><img src="https://i.imgur.com/Wuslipn.png">](https://youtu.be/P3Z84LlK9gc?t=318)
-
-***
-
-#### Modding discord user virtigo (virtigo#9669) inspires with this how-to video creating awesome looking train bridge supports
-
-[Youtube: Handrail (fence) monorail supports<p><img src="https://i.imgur.com/hzsOIuT.png">](https://youtu.be/oww8aPohVA8)
-
-***
-
 
 ## Images
 
-![](https://i.imgur.com/zwwzwOZ.png "Epic battle")
-![](https://i.imgur.com/SLN5MfM.png "Shrunken constructor")
-![](https://i.imgur.com/Jtx7Vyi.png "Rotated foundations and wall")
 ![](https://i.imgur.com/twi1nso.png "On-screen tips")
 
 ## Image Attribution
